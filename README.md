@@ -80,7 +80,7 @@ Z 5V LED pásku byl oddělen třídiodový segment. Na jeho měděné plošky (`
 
 Hotový LED pásek byl poté nalepen z vnější strany čelního panelu přímo pod řadu spínačů a jeho přívodní vodiče byly protaženy otvorem dovnitř krabičky.
 
-![Nalepení 5V LED pásku na čelní panel a protažení vodičů dovnitř krabičky](IMG_8612.jpeg)
+![Nalepení 5V LED pásku na čelní panel a protažení vodičů dovnitř krabičky](IMG_8620.jpeg)
 
 ### 4.6 Úprava USB napájení a finální zapojení obvodu
 Napájecí USB kabel byl zkrácen, odizolován a konce napájecích vodičů (`+5V` a `GND`) byly pocínovány. Následně byl kabel protažen do krabičky a připojen ke zbytku obvodu:
