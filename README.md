@@ -106,6 +106,4 @@ Napájecí USB kabel byl zkrácen, odizolován a konce napájecích vodičů (`+
 Výsledkem stavby je funkční hardwarový kombinační zámek napájený bezpečným napětím 5 V DC, který rozsvítí LED pásek pouze při nastavení správné kombinace přepínačů. Při realizaci se v praxi potvrdilo, jak důležité je předběžné pocínování vodičů, důsledná izolace spojů smršťovací bužírkou a průběžná kontrola obvodu multimetrem ještě před jeho uzavřením.
 
 ### Použité zdroje a poděkování
-* **Zapojení a funkce spínačů v sérii:** Učivo předmětu Základy elektrotechniky a Číslicová technika (sériové řazení spínacích prvků, logická funkce AND).
-* **Standard napájení USB 2.0:** Specifikace barevného značení napájecích vodičů VBUS (`+5V` červená) a `GND` (černá).
-* **Poděkování:** Děkuji AI asistentovi (Google Gemini) za konzultace při návrhu zapojení, postupu diagnostiky obvodu multimetrem a struktuře technické dokumentace.
+
