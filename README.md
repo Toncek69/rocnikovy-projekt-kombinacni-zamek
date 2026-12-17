@@ -42,7 +42,7 @@ Správný odemykací kód je tedy **Dolů – Nahoru – Nahoru – Dolů**. Př
 * **Napájecí kabel s konektorem USB-A:** využity napájecí žíly `+5V` (červená) a `GND` (černá).
 * **Propojovací lankové vodiče (licny):** pro sériové propojení kontaktů spínačů.
 * **Smršťovací bužírky (různé průměry):** pro elektrickou izolaci kontaktů a mechanické zpevnění pájených spojů.
-* **Krabička (šasi prototypu):** slouží jako nosný čelní panel a kryt vnitřní kabeláže.
+* **Krabička (nosný kryt prototypu):** kartonová krabička, která drží spínače s LED páskem pohromadě a zakrývá vnitřní zapojení.
 
 ---
 
