@@ -92,7 +92,7 @@ Napájecí USB kabel byl zkrácen, odizolován a konce napájecích vodičů (`+
 ![Finální vnitřní zapojení celého kombinačního zámku](IMG_8611.jpeg)
 
 ### 4.7 Video ukázka funkčního zámku
-* **Odkaz na video z testování (napájení z powerbanky):** *(Bude doplněno po natočení finální ukázky)*
+* **video z testování:** *(Bude doplněno)*
 
 ---
 
@@ -106,4 +106,5 @@ Napájecí USB kabel byl zkrácen, odizolován a konce napájecích vodičů (`+
 Výsledkem stavby je funkční hardwarový kombinační zámek napájený bezpečným napětím 5 V DC, který rozsvítí LED pásek pouze při nastavení správné kombinace přepínačů. Při realizaci se v praxi potvrdilo, jak důležité je předběžné pocínování vodičů, důsledná izolace spojů smršťovací bužírkou a průběžná kontrola obvodu multimetrem ještě před jeho uzavřením.
 
 ### Použité zdroje a poděkování
+*(Bude doplněno)*
 
